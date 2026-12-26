@@ -14,7 +14,7 @@ Website portofolio bidang Psikologi Industri dan Organisasi yang memuat kompeten
 
 ## Teknologi
 
-HTML, CSS, dan JavaScript tanpa framework, dipublikasikan di Vercel. Website dikembangkan dengan bantuan AI melalui prompt engineering.
+HTML, CSS, dan JavaScript tanpa framework, dipublikasikan di Vercel. Website dikembangkan dengan bantuan AI melalui prompt engineering. Prompt dan prosesnya didokumentasikan di folder [`prompt/`](prompt/README.md).
 
 ## Struktur
 
@@ -26,6 +26,7 @@ HTML, CSS, dan JavaScript tanpa framework, dipublikasikan di Vercel. Website dik
 | `style.css` | Gaya tampilan |
 | `tema.js` | Pengaturan tema awal |
 | `font/` | Font Public Sans |
+| `prompt/` | Dokumentasi prompt pengerjaan |
 | `vercel.json` | Header keamanan |
 
 ## Menjalankan secara lokal
