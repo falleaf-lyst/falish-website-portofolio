@@ -113,7 +113,9 @@
   const evidenceFor = id => sources().flatMap(s => s.list.map((x, i) => ({ s, x, i })).filter(({ x }) => (x.kompetensi || []).includes(id)));
 
   // Kompetensi teratas di lembar profil
-  const renderTop = () => { $("#topKomp").innerHTML = allKomp().sort((a, b) => lv(b.level) - lv(a.level)).slice(0, 3).map(k =>
+  // Level yang sama diurutkan dari bukti terbanyak. Posisi yang belum dimulai (punya label) tidak dihitung
+  const proven = id => evidenceFor(id).filter(({ x }) => !x.label).length;
+  const renderTop = () => { $("#topKomp").innerHTML = allKomp().sort((a, b) => lv(b.level) - lv(a.level) || proven(b.id) - proven(a.id)).slice(0, 3).map(k =>
     `<li><span>${t(k.nama)}</span>${meter(k.level, "lead")}<span class="lv">${lv(k.level)}/5</span></li>`).join(""); };
 
   let kTab = "hard", kSel = null;
