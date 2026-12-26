@@ -1,0 +1,16 @@
+# Rahasia dan pengaturan akun
+.vercel/
+*recovery*
+.env*
+*.pem
+*.key
+
+# Arsip dan catatan pribadi
+_arsip/
+CARA-EDIT.md
+
+# Berkas sistem
+node_modules/
+.DS_Store
+Thumbs.db
+desktop.ini
