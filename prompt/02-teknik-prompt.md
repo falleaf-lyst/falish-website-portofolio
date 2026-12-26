@@ -1,53 +1,118 @@
-# Teknik prompt yang dipakai
+# Teknik Prompt
 
-Setiap teknik disertai contoh dari projek ini. Prompt lengkapnya ada di [riwayat prompt](01-riwayat-prompt.md).
+Dokumen ini menguraikan teknik prompt yang digunakan dalam projek, alasan penggunaannya, serta penerapannya. Nomor prompt merujuk pada [Riwayat Prompt](01-riwayat-prompt.md).
+
+## Ringkasan
+
+| No. | Teknik | Manfaat | Prompt |
+|---|---|---|---|
+| 1 | Menetapkan satu sumber data | Menjaga akurasi informasi | 4.2 |
+| 2 | Menyatakan batasan perubahan | Mencegah perubahan yang tidak diperlukan | 5.3 |
+| 3 | Menyertakan contoh masalah | Memperjelas pola yang harus diperbaiki | 5.3 |
+| 4 | Meminta usulan sebelum pengerjaan | Mengurangi pengerjaan ulang | 3.1, 8.1 |
+| 5 | Menetapkan kriteria fungsional | Menghasilkan fitur yang berguna | 3.1 |
+| 6 | Memadukan sifat dan batasnya | Mempersempit pilihan gaya | 1.2, 5.3 |
+| 7 | Menyusun instruksi terstruktur | Memastikan setiap informasi diproses | 4.1 |
+| 8 | Meninjau dan menolak usulan | Menjaga kendali atas hasil | 5.2, 8.2 |
+
+---
 
 ## 1. Menetapkan satu sumber data
 
-> hapus semua informasi yang tidak tercantum dalam CV
+**Penjelasan:** AI diarahkan untuk menggunakan satu dokumen sebagai acuan.
 
-AI bisa menambahkan informasi yang terdengar wajar tetapi tidak benar. Dengan menjadikan CV sebagai acuan, setiap fakta di website bisa dicek ke satu dokumen.
+**Penerapan:**
 
-## 2. Memisahkan yang diubah dan yang dipertahankan
+> Hapus semua informasi yang tidak tercantum dalam CV.
 
-> desainnya jadikan tetap sama, tapi tulisan kek gitu direvisi agar on point
+**Alasan:** AI dapat menghasilkan informasi yang terdengar wajar tetapi tidak akurat. Dengan CV sebagai acuan, setiap fakta dapat diperiksa pada satu dokumen.
 
-Prompt sebelumnya, "jadikan website portofolio ini profesional, tidak bertele tele", tidak menyebut batasan desain. Akibatnya AI merombak seluruh tampilan. Setelah batasnya jelas, hanya teks dan font yang berubah.
+## 2. Menyatakan batasan perubahan
 
-## 3. Mengutip contoh yang salah
+**Penjelasan:** prompt menyebutkan bagian yang diubah sekaligus bagian yang dipertahankan.
 
-> tulisan seperti "PIO·01" [...] ini aneh gitu loh. kesannya jadi kek AI banget
+**Perbandingan:**
 
-Mengutip teks yang bermasalah lebih jelas daripada hanya berkata "perbaiki tulisannya". AI bisa mengenali polanya, lalu memperbaiki teks lain yang serupa.
+| Sebelum | Sesudah |
+|---|---|
+| Jadikan website ini profesional dan tidak bertele-tele. | Pertahankan desain, revisi teks agar langsung pada intinya, dan gunakan font yang lebih formal tetapi tidak kaku. |
+| Seluruh desain ikut berubah. | Hanya teks dan font yang berubah. |
 
-## 4. Meminta diskusi sebelum pengerjaan
+**Alasan:** tanpa batasan, AI menafsirkan sendiri ruang lingkup perubahan.
 
-> sebelum website direvisi, diskusi dulu sama aku terkait apa aja yg perlu diubah
+## 3. Menyertakan contoh masalah
 
-AI menyajikan daftar perubahan dan alasannya, lalu menunggu keputusan. Cara ini mencegah pengerjaan ulang dan menjaga keputusan tetap di tangan manusia.
+**Penjelasan:** teks yang bermasalah dikutip langsung di dalam prompt.
 
-## 5. Menjelaskan fungsi, bukan hanya tampilan
+**Penerapan:**
 
-> desain juga perlu untuk interaktif, tapi tetap fungsional, bukan hanya interaktif untuk sekadar dekorasi
+> Label seperti "PIO·01" terasa tidak wajar. Revisi teks semacam itu agar langsung pada intinya.
 
-Kriteria ini menghasilkan fitur yang berguna, seperti matriks kompetensi yang menampilkan pengalaman terkait saat diklik.
+**Alasan:** contoh konkret memperjelas masalah dan membantu AI menemukan teks lain dengan pola serupa.
 
-## 6. Memberi kesan yang diinginkan beserta batasnya
+## 4. Meminta usulan sebelum pengerjaan
 
-> fontnya jadikan lebih formal tapi tidak kaku
+**Penjelasan:** AI diminta menyampaikan rencana dan menunggu persetujuan.
 
-Dua sifat yang saling membatasi mempersempit pilihan. Permintaan sebelumnya hanya menyebut font yang "profesional", dan hasilnya font serif yang terlalu kaku.
+**Penerapan:**
 
-## 7. Menjawab dengan nomor
+> Sebelum merevisi website, diskusikan terlebih dahulu perubahan yang diperlukan.
 
-Saat AI mengajukan beberapa pertanyaan bernomor, jawaban ditulis dengan nomor yang sama. Setiap keputusan jadi jelas dan tidak ada yang terlewat.
+**Alasan:** keputusan diambil sebelum file diubah, sehingga kesalahpahaman dapat diketahui lebih awal.
 
-## 8. Menolak usulan AI
+## 5. Menetapkan kriteria fungsional
 
-Tidak semua usulan diterima. Contohnya, AI menyarankan grafik saham di latar dihapus, tetapi grafik itu dipertahankan karena menjadi ciri desain.
+**Penjelasan:** prompt menjelaskan fungsi yang diharapkan, bukan hanya tampilannya.
+
+**Penerapan:**
+
+> Interaksi harus fungsional, bukan sekadar dekorasi.
+
+**Alasan:** kriteria ini mengarahkan pengembangan matriks kompetensi yang menampilkan pengalaman terkait ketika dipilih.
+
+## 6. Memadukan sifat dan batasnya
+
+**Penjelasan:** dua sifat yang saling membatasi digunakan untuk menggambarkan gaya.
+
+**Penerapan:**
+
+> Gunakan font yang lebih formal tetapi tidak kaku.
+
+**Alasan:** kata "profesional" saja sebelumnya menghasilkan font serif yang terlalu kaku. Penambahan batas mempersempit pilihan hingga diperoleh Public Sans.
+
+## 7. Menyusun instruksi terstruktur
+
+**Penjelasan:** informasi dan jawaban disampaikan dalam daftar bernomor.
+
+**Penerapan:** data profil dikirim sebagai daftar bernomor. Pertanyaan bernomor dari AI juga dijawab dengan nomor yang sama.
+
+**Alasan:** struktur ini mempermudah pemeriksaan dan mengurangi risiko informasi terlewat.
+
+## 8. Meninjau dan menolak usulan
+
+**Penjelasan:** setiap hasil AI dinilai sebelum diterima.
+
+**Penerapan:**
+
+- Desain minimalis dengan font serif ditolak karena terlalu kaku.
+- Usulan menghapus grafik saham ditolak karena grafik tersebut merupakan ciri desain.
+
+**Alasan:** AI memberikan alternatif, sedangkan keputusan akhir mempertimbangkan tujuan dan identitas yang ingin ditampilkan.
+
+---
+
+## Pola prompt yang efektif
+
+Berdasarkan pengalaman dalam projek ini, prompt untuk perubahan besar sebaiknya memuat lima unsur:
+
+1. **Tujuan:** hasil yang ingin dicapai.
+2. **Konteks:** kondisi saat ini dan sasaran pembaca.
+3. **Batasan:** bagian yang tidak boleh berubah.
+4. **Contoh:** kutipan masalah atau gambaran hasil.
+5. **Proses:** langkah yang memerlukan persetujuan.
 
 ## Pelajaran
 
-- **Prompt singkat cocok untuk perubahan kecil.** Untuk perubahan besar, sebutkan tujuan, batasan, dan hal yang tidak boleh berubah.
-- **Hasil pertama jarang tepat.** Desain projek ini berganti arah beberapa kali sebelum cocok.
-- **Hasil AI tetap perlu diperiksa.** Fakta dicocokkan dengan CV, dan tampilan dicek sebelum dipublikasikan.
+- Prompt singkat memadai untuk perubahan kecil. Perubahan besar memerlukan batasan yang jelas.
+- Hasil pertama perlu diperlakukan sebagai rancangan. Arah desain projek ini berubah beberapa kali sebelum ditetapkan.
+- Hasil AI tetap memerlukan pemeriksaan, baik terhadap fakta, tampilan, maupun keamanan.

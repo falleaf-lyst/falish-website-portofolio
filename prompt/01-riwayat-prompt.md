@@ -1,93 +1,206 @@
-# Riwayat prompt
+# Riwayat Prompt
 
-Prompt dikutip sesuai aslinya, termasuk gaya bahasa sehari-hari. Tanda `[...]` berarti ada bagian yang dipotong. Tidak semua prompt dimuat, hanya yang mengubah arah atau isi website.
+Dokumen ini menyajikan prompt utama berdasarkan urutan pengerjaan. Prompt telah disunting ke dalam bahasa baku tanpa mengubah maksudnya.
 
-## Tahap 1: Versi awal (13 Desember 2026)
+## Ringkasan tahapan
 
-> eksekusi untuk membuat website portofolio yang interaktif, menarik, dan profesional. [...]
+| Tahap | Tanggal | Fokus | Hasil utama |
+|---|---|---|---|
+| 1 | 13 Desember 2026 | Versi awal | Website pertama dipublikasikan |
+| 2 | 13 Desember 2026 | Eksplorasi desain | Konsep fantasi diuji, lalu tidak dilanjutkan |
+| 3 | 13 Desember 2026 | Penetapan arah desain | Konsep asesmen, MSDM, dan pasar modal |
+| 4 | 15–23 Desember 2026 | Pengisian data | CV ditetapkan sebagai sumber data |
+| 5 | 23 Desember 2026 | Penyederhanaan | Teks diringkas dan font diganti |
+| 6 | 23 Desember 2026 | Keamanan | Header keamanan diterapkan |
+| 7 | 23 Desember 2026 | Pendalaman isi | Rincian projek ditambahkan |
+| 8 | 23–24 Desember 2026 | Sinkronisasi dengan CV | Isi website disesuaikan dengan CV terbaru |
+| 9 | 26 Desember 2026 | Rilis di GitHub | Kode dan dokumentasi dipublikasikan |
 
-**Hasil:** versi pertama website berisi kontak, dengan teks sementara di bagian lain.
+---
 
-> hmm, aku mau style-nya warna biru dan putih, lalu font-nya agak terlalu kaku ya. profesional tapi fleksibel gitu, jangan yang terlalu kaku style-nya
+## Tahap 1: Versi awal
 
-**Hasil:** warna diganti menjadi biru dan putih, dengan font yang lebih luwes.
+**Tujuan:** memperoleh website dasar yang dapat dipublikasikan dan dikembangkan.
 
-## Tahap 2: Eksplorasi desain (13 Desember 2026)
+**Prompt 1.1**
 
-> ntah kenapa rasanya desain website portofolio ini terkesan murah dan umum [...] aku ingin desain yang unik, tidak terlalu profesional pun tidak apa apa, jika bisa aku ingin desainnya mengandung unsur game Genshin Impact.
->
-> khusus fitur selain kontakku, cukup berikan instruksi apa yang perlu dimuat dalam setiap section, tidak perlu menuliskan informasi tentang diriku yang kamu ketahui. biarkan aku saja yang mengedit [...]
+> Buatkan website portofolio yang interaktif, menarik, dan profesional, lalu publikasikan di Vercel. Cantumkan tautan kontak yang saya berikan.
 
-**Hasil:** desain bernuansa fantasi dengan ornamen buatan sendiri, tanpa aset resmi dari game tersebut. Setiap bagian berisi instruksi pengisian, dan pola ini menjadi dasar pemisahan isi ke `content.js`.
+**Prompt 1.2**
 
-**Evaluasi:** audit desain menemukan latar dan efeknya terlalu ramai, sehingga teks sulit dibaca. Arah ini tidak dilanjutkan.
+> Gunakan warna biru dan putih. Font saat ini terlalu kaku. Saya menginginkan kesan yang profesional, tetapi tetap fleksibel.
 
-## Tahap 3: Menemukan arah yang tepat (13 Desember 2026)
+**Hasil:** website pertama berhasil dipublikasikan. Bagian selain kontak masih berisi teks sementara. Warna dan font kemudian disesuaikan dengan masukan.
 
-> sepertinya aku lebih memilih desain yang mengombinasikan profesionalisme di bidang asesmen dan manajemen sumber daya manusia (psikologi industri dan organisasi), sekaligus pasar modal saham
->
-> aku juga ingin font yang digunakan menunjukkan kesan profesional, tetapi tidak kaku dan tetap mudah dibaca. desain juga perlu untuk interaktif, tapi tetap fungsional, bukan hanya interaktif untuk sekadar dekorasi. layar pembuka juga hapus saja
->
-> bisa beri aku arah desain untuk yang seperti ini seperti apa?
+**Evaluasi:** website sudah berfungsi, tetapi desainnya terkesan umum dan belum mencerminkan bidang yang ditekuni.
 
-**Hasil:** AI mengajukan arah desain dan pilihan font terlebih dahulu, dan pengerjaan dimulai setelah ada keputusan.
+---
 
-> garis grid tipis itu justru jadiin kesan websitenya kotor [...] gimana cara kamu gabungin vibes asesor assesment center, manajemen sumber daya manusia, dan trader saham untuk nuansa di background?
+## Tahap 2: Eksplorasi desain
 
-> background grafik itu bisa diubah jadi candle yang realistis g secara pergerakannya? lalu backgroundnya selalu mengikuti tampilan user meskipun discroll ke atas maupun bawah. khusus mode cerah, warna background jadi putih bersih? lalu font-nya hitam pekat?
+**Tujuan:** menemukan identitas visual yang lebih khas.
 
-**Hasil:** grafik candlestick sebagai latar yang tetap di layar, mode terang dan gelap, serta matriks kompetensi yang bisa diklik.
+**Prompt 2.1**
 
-## Tahap 4: Mengisi data dari CV (15–23 Desember 2026)
+> Desain website ini terkesan umum dan banyak digunakan. Saya menginginkan desain yang unik, dengan nuansa yang terinspirasi dari gim Genshin Impact.
 
-> tambahkan semua informasi di bawah ini: [...]
+**Prompt 2.2**
 
-> masukkan semua informasi terkait CV dan masukkan file CV dan fotoku ke dalam website, hapus semua informasi yang tidak tercantum dalam CV
+> Selain bagian kontak, cukup tuliskan instruksi mengenai informasi yang perlu dimuat pada setiap bagian. Jangan menuliskan informasi tentang diri saya. Saya akan mengisinya sendiri.
 
-**Hasil:** CV ditetapkan sebagai sumber data, dan informasi yang tidak ada di CV dihapus.
+**Hasil:** dibuat desain bernuansa fantasi dengan ornamen buatan sendiri, tanpa aset resmi dari gim tersebut. Setiap bagian memuat instruksi pengisian.
 
-## Tahap 5: Penyederhanaan dan koreksi (23 Desember 2026)
+**Evaluasi:** audit desain menunjukkan bahwa latar dan efek visual terlalu ramai sehingga teks sulit dibaca. Konsep ini juga kurang sesuai dengan tujuan profesional.
 
-> jadikan website portofolio ini profesional, tidak bertele tele
+**Keputusan:** konsep fantasi tidak dilanjutkan. Pemisahan isi dari kode tetap dipertahankan melalui file `content.js`.
 
-> muatan informasi intinya jangan dihapus, tapi muatan selain informasi inti
+---
 
-**Hasil:** AI merombak desain menjadi minimalis dengan font serif. Hasilnya ditolak:
+## Tahap 3: Penetapan arah desain
 
-> font-nya kembalikan semula, desainnya kembalikan semula aja. ini terlalu kaku
+**Tujuan:** menetapkan desain yang mewakili bidang asesmen, manajemen sumber daya manusia, dan pasar modal.
 
-Desain semula dipulihkan. Masalah sebenarnya ternyata ada pada teks:
+**Prompt 3.1**
 
-> tulisan seperti "PIO·01" "Disusun seperti laporan assessment center: setiap kompetensi dinilai dengan skala berjangkar 1–5 dan dibuktikan dari beberapa sumber. [...]" ini aneh gitu loh. kesannya jadi kek AI banget
->
-> desainnya jadikan tetap sama, tapi tulisan kek gitu direvisi agar on point, kemudian fontnya jadikan lebih formal tapi tidak kaku
+> Saya memilih desain yang memadukan profesionalisme di bidang asesmen dan manajemen sumber daya manusia dengan nuansa pasar modal. Font harus terkesan profesional, tidak kaku, dan mudah dibaca. Interaksi harus fungsional, bukan sekadar dekorasi. Hapus layar pembuka. Jelaskan arah desain yang Anda usulkan.
 
-**Hasil:** kode dan kalimat pengantar yang tidak perlu dihapus, label disederhanakan, dan font diganti menjadi Public Sans. Desain tidak berubah.
+**Prompt 3.2**
 
-## Tahap 6: Keamanan (23 Desember 2026)
+> Garis grid tipis membuat website terkesan kotor. Jelaskan cara memadukan nuansa asesor assessment center, manajemen sumber daya manusia, dan pasar modal pada latar.
 
-> sekaligus perkuat sistem keamanan websitenya ya
+**Prompt 3.3**
 
-**Hasil:** Content Security Policy dan header keamanan lain ditambahkan di `vercel.json`. Font disimpan di dalam projek, dan file pribadi tidak ikut dipublikasikan.
+> Ubah grafik latar menjadi candlestick dengan pergerakan yang realistis. Pastikan latar tetap terlihat saat halaman digulir. Pada mode terang, gunakan latar putih bersih dan teks hitam pekat.
 
-## Tahap 7: Memperdalam isi (23 Desember 2026)
+**Hasil:**
 
-> berikan juga rincian untuk portofolio website, masa cuma "website ini, dikerjakan dengan prompt engineering"
+- Grafik candlestick sebagai latar yang tetap di layar
+- Mode terang dan mode gelap
+- Matriks kompetensi yang menampilkan pengalaman terkait
+- Filter pada bagian portofolio dan pencapaian
 
-**Hasil:** setiap projek memiliki daftar rincian, bukan hanya satu kalimat.
+**Evaluasi:** meminta arah desain sebelum pengerjaan mempermudah pemilihan konsep. Masukan yang menyebutkan elemen dan masalahnya, seperti garis grid, menghasilkan perbaikan yang lebih tepat.
 
-## Tahap 8: Penyesuaian dengan CV terbaru (23–24 Desember 2026)
+---
 
-> aku barusan memperbarui CV-ku, identifikasi apa saja di website yg perlu kusesuaikan dan upload juga CV terbaru ke website. tapi sebelum website direvisi, diskusi dulu sama aku terkait apa aja yg perlu diubah
+## Tahap 4: Pengisian data
 
-**Hasil:** AI membandingkan CV baru dengan CV yang tayang, lalu menyajikan daftar perbedaan dan usulan. Website belum diubah sampai ada jawaban:
+**Tujuan:** mengganti teks sementara dengan data yang akurat.
 
-> yang perlu disesuaikan di website, oke aja. tapi pasar modal juga pertahankan aja keknya [...] grafik saham pertahankan. proyek asisten trading saham okelah ganti kategori
+**Prompt 4.1**
 
-**Hasil:** hanya perubahan yang disetujui yang diterapkan. Usulan menghapus grafik saham ditolak.
+> Tambahkan seluruh informasi berikut ke bagian yang sesuai. *(Dilanjutkan dengan daftar bernomor berisi peran, pendidikan, IPK, bahasa, dan mata kuliah.)*
 
-## Tahap 9: Rilis di GitHub (26 Desember 2026)
+**Prompt 4.2**
 
-> aku mau upload projek ini ke github. boleh bantu aku untuk upload dan sampaikan padaku apa saja yg diupload serta apa yang tidak boleh diupload?
+> Masukkan seluruh informasi dari CV beserta file CV dan foto saya ke website. Hapus semua informasi yang tidak tercantum dalam CV.
 
-**Hasil:** file dipilah sebelum diunggah. File rahasia, arsip, dan catatan pribadi dikecualikan lewat `.gitignore`.
+**Hasil:** isi website bersumber dari CV, dan CV dapat diunduh langsung dari website.
+
+**Evaluasi:** penetapan satu sumber data mempermudah pemeriksaan dan mencegah munculnya informasi yang tidak dapat dibuktikan.
+
+---
+
+## Tahap 5: Penyederhanaan dan koreksi
+
+**Tujuan:** membuat website lebih ringkas tanpa menghilangkan informasi inti.
+
+**Prompt 5.1**
+
+> Jadikan website ini profesional dan tidak bertele-tele. Pertahankan informasi inti dan hapus hanya muatan di luar informasi inti. Gunakan font yang profesional, selayaknya seorang asesor.
+
+**Hasil:** AI mengubah desain menjadi minimalis dengan font serif.
+
+**Prompt 5.2**
+
+> Kembalikan font dan desain seperti semula. Hasil ini terlalu kaku.
+
+**Hasil:** desain sebelumnya dipulihkan.
+
+**Prompt 5.3**
+
+> Label seperti "PIO·01" dan kalimat "Disusun seperti laporan assessment center: setiap kompetensi dinilai dengan skala berjangkar 1–5 dan dibuktikan dari beberapa sumber" terasa tidak wajar. Pertahankan desain, revisi teks semacam itu agar langsung pada intinya, dan gunakan font yang lebih formal tetapi tidak kaku.
+
+**Hasil:**
+
+- Kode dan kalimat pengantar yang tidak diperlukan dihapus
+- Label disederhanakan
+- Font diganti menjadi Public Sans
+- Desain tidak berubah
+
+**Evaluasi:** Prompt 5.1 tidak menyebutkan bahwa desain harus dipertahankan, sehingga perubahan melampaui kebutuhan. Prompt 5.3 berhasil karena memuat contoh masalah, bagian yang dipertahankan, dan hasil yang diharapkan.
+
+---
+
+## Tahap 6: Keamanan
+
+**Tujuan:** melindungi website dan file pribadi.
+
+**Prompt 6.1**
+
+> Perkuat sistem keamanan website, lalu publikasikan hasil revisi terbaru.
+
+**Hasil:**
+
+- Content Security Policy yang membatasi sumber skrip, gaya, font, dan gambar
+- Header `X-Frame-Options`, `X-Content-Type-Options`, `Referrer-Policy`, `Permissions-Policy`, dan HSTS
+- Font disimpan di dalam projek sehingga tidak bergantung pada layanan luar
+- File pribadi dikecualikan dari publikasi
+
+**Evaluasi:** keamanan diperiksa kembali setelah deploy dengan memastikan header aktif dan file pribadi tidak dapat diakses publik.
+
+---
+
+## Tahap 7: Pendalaman isi
+
+**Tujuan:** menjelaskan projek secara lebih informatif.
+
+**Prompt 7.1**
+
+> Tambahkan rincian untuk projek website portofolio. Keterangan "website ini, dikerjakan dengan prompt engineering" belum cukup menjelaskan projek.
+
+**Prompt 7.2**
+
+> Sesuaikan rincian pekerjaan dengan CV dan pastikan memenuhi standar Applicant Tracking System (ATS).
+
+**Hasil:** setiap projek memuat ringkasan, daftar rincian, metode, dan kompetensi terkait. Rincian pekerjaan menggunakan istilah lengkap yang umum di bidang sumber daya manusia.
+
+**Evaluasi:** kritik terhadap teks yang terlalu singkat membantu AI memahami tingkat kedalaman yang dibutuhkan.
+
+---
+
+## Tahap 8: Sinkronisasi dengan CV
+
+**Tujuan:** menjaga kesesuaian website dengan CV yang terus diperbarui.
+
+**Prompt 8.1**
+
+> Saya telah memperbarui CV. Identifikasi bagian website yang perlu disesuaikan dan unggah CV terbaru. Sebelum merevisi website, diskusikan terlebih dahulu perubahan yang diperlukan.
+
+**Hasil:** AI membandingkan kedua versi CV, lalu menyajikan daftar perbedaan, usulan teks, dan hal yang perlu diputuskan. Website belum diubah pada tahap ini.
+
+**Prompt 8.2**
+
+> Saya menyetujui usulan perubahan teks. Pertahankan minat pada pasar modal dan grafik saham di latar. Ubah kategori projek asisten trading.
+
+**Hasil:** hanya perubahan yang disetujui yang diterapkan. Usulan AI untuk menghapus grafik saham tidak digunakan.
+
+**Evaluasi:** diskusi sebelum pengerjaan memperjelas ruang lingkup dan mencegah perubahan yang tidak diinginkan.
+
+---
+
+## Tahap 9: Rilis di GitHub
+
+**Tujuan:** mempublikasikan kode sumber dan dokumentasi secara aman.
+
+**Prompt 9.1**
+
+> Bantu saya mengunggah projek ini ke GitHub. Jelaskan file yang diunggah dan file yang tidak boleh diunggah.
+
+**Prompt 9.2**
+
+> Buatkan beberapa dokumen yang menjelaskan secara rinci prompt pengerjaan projek ini, lalu unggah ke GitHub.
+
+**Hasil:** file dipilah sebelum diunggah. File rahasia, arsip, dan catatan pribadi dikecualikan melalui `.gitignore`. Dokumentasi prompt ditempatkan di folder `prompt/`.
+
+**Evaluasi:** pemilahan sebelum unggahan pertama penting karena Git menyimpan riwayat perubahan, termasuk file yang kemudian dihapus.
