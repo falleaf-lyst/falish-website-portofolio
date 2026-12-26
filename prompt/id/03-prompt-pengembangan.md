@@ -33,6 +33,7 @@ CV saya telah diperbarui dan terlampir. Bandingkan dengan content-id.js dan cont
 1. Informasi yang berbeda
 2. Informasi yang belum ada di website
 3. Informasi di website yang tidak lagi ada di CV
+4. Level kompetensi yang perlu dinaikkan atau diturunkan, beserta buktinya. Posisi yang belum dimulai tidak dihitung
 
 Berikan usulan untuk setiap perbedaan. Jangan mengubah file sebelum saya menyetujuinya. Setelah disetujui, perbarui kedua bahasa dan file CV.
 ```

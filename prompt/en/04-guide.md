@@ -33,6 +33,7 @@
 
 - [ ] Names, dates, and figures match your CV
 - [ ] The AI has not added any information
+- [ ] Every skill level matches evidence you have
 - [ ] You have read the text in both languages and the translation is right
 - [ ] Each Download CV option opens the right file
 - [ ] All links work

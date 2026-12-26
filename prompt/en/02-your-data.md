@@ -92,22 +92,24 @@ Other:
 
 ## Choosing a level
 
-| Level | Meaning |
+| Level | Evidence needed |
 |---|---|
-| 1 Basic | Understands the concept and needs guidance |
-| 2 Developing | Has applied it in a limited scope |
-| 3 Competent | Applies it independently on common tasks |
-| 4 Proficient | Applies it regularly and can handle problems |
-| 5 Expert | Is a reference for others and can mentor them |
+| 1 Basic | Understands the concept, has not applied it |
+| 2 Developing | Recently learned or applied in a limited scope, such as one activity or a certificate without practice |
+| 3 Competent | Applied in several tasks, including coursework projects |
+| 4 Proficient | Applied repeatedly in real situations or backed by a measurable result |
+| 5 Expert | A reference for others or mentors them |
 
-Choose a level you can support with an example in an interview.
+- A role that has not started does not count as evidence.
+- Choose a level you can explain with an example in an interview.
+- Leave the level empty if you are unsure. The AI sets it from the evidence in your data.
 
 ## Completing the form from a CV
 
 If you already have a CV, attach it and use this prompt:
 
 ```text
-Complete the PERSONAL DATA form below from the attached CV. Use only information stated in the CV. Mark data you cannot find as [TO BE COMPLETED], including skill levels. Do not guess.
+Complete the PERSONAL DATA form below from the attached CV. Use only information stated in the CV. Mark data you cannot find as [TO BE COMPLETED]. Do not guess. Leave skill levels empty.
 
 [paste the form]
 ```

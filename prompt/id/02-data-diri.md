@@ -92,22 +92,24 @@ Lainnya:
 
 ## Panduan menentukan level
 
-| Level | Arti |
+| Level | Bukti yang dibutuhkan |
 |---|---|
-| 1 Dasar | Memahami konsep dan memerlukan bimbingan |
-| 2 Berkembang | Pernah menerapkan dalam lingkup terbatas |
-| 3 Cakap | Dapat menerapkan secara mandiri pada tugas umum |
-| 4 Mahir | Terbiasa menerapkan dan dapat menangani kendala |
-| 5 Ahli | Menjadi rujukan dan dapat membimbing orang lain |
+| 1 Dasar | Memahami konsep, belum menerapkan |
+| 2 Berkembang | Baru dipelajari atau diterapkan dalam lingkup terbatas, misalnya satu kegiatan atau sertifikat tanpa praktik |
+| 3 Cakap | Diterapkan dalam beberapa tugas, termasuk proyek kuliah |
+| 4 Mahir | Diterapkan berulang di situasi nyata atau memiliki hasil terukur |
+| 5 Ahli | Menjadi rujukan atau membimbing orang lain |
 
-Pilih level yang dapat Anda buktikan dengan contoh saat wawancara.
+- Posisi yang belum dimulai tidak dihitung sebagai bukti.
+- Pilih level yang dapat Anda jelaskan dengan contoh saat wawancara.
+- Kosongkan level jika ragu. AI akan menentukannya berdasarkan bukti pada data Anda.
 
 ## Mengisi formulir dari CV
 
 Jika CV sudah tersedia, lampirkan CV dan gunakan prompt berikut:
 
 ```text
-Isi formulir DATA DIRI berikut berdasarkan CV terlampir. Gunakan hanya informasi yang tercantum di CV. Beri tanda [PERLU DIISI] pada data yang tidak ditemukan, termasuk level kompetensi. Jangan menebak.
+Isi formulir DATA DIRI berikut berdasarkan CV terlampir. Gunakan hanya informasi yang tercantum di CV. Beri tanda [PERLU DIISI] pada data yang tidak ditemukan. Jangan menebak. Kosongkan level kompetensi.
 
 [tempel formulir]
 ```

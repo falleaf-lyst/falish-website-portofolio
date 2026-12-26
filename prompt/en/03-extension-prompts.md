@@ -33,6 +33,7 @@ My CV has been updated and is attached. Compare it with content-id.js and conten
 1. Information that differs
 2. Information missing from the website
 3. Information on the website that is no longer in the CV
+4. Skill levels to raise or lower, with the evidence. Roles that have not started do not count
 
 Suggest a change for each difference. Do not edit any file until I approve. After approval, update both languages and the CV files.
 ```

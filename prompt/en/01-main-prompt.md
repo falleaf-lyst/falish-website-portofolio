@@ -517,7 +517,7 @@ Navigation:
 </div></header>
 ```
 
-Profile. The sheet on the right shows the three skills with the highest level:
+Profile. The sheet on the right shows the three skills with the highest level. If levels are equal, put the one with the most related experience first. Roles that have not started do not count:
 
 ```html
 <section class="hero" id="profile"><div class="wrap hero-grid">
@@ -619,6 +619,14 @@ Icons:
 ## 7. Competencies section
 
 - Two tabs: Hard skill and Soft skill.
+- Set levels from the evidence in the PERSONAL DATA, not from the number of skills listed:
+  - 1 Basic: understands the concept, has not applied it
+  - 2 Developing: recently learned or applied in a limited scope, such as one activity or a certificate without practice
+  - 3 Competent: applied in several tasks, including coursework projects
+  - 4 Proficient: applied repeatedly in real situations or backed by a measurable result
+  - 5 Expert: a reference for others or mentors them
+- A role that has not started is not evidence. If a level in the PERSONAL DATA is empty, set it with this scale. If a given level exceeds its evidence, keep that level and share your suggestion at the end of your reply.
+- Skill descriptions name real evidence, such as the activity or its result.
 - The meter has five segments. Segments up to the skill level use the `f` class.
 - The detail panel shows five scale boxes, the description, tools, and related experience. Hide empty parts.
 - The matrix has the columns Experience, Projects, and Organizations. Each cell shows up to four dots and the number of related items, or a dash when there are none.
@@ -735,6 +743,7 @@ External links use `target="_blank" rel="noopener"`. Do not write passwords, tok
    - Every fact comes from the PERSONAL DATA
    - Both content files have the same structure, order, and `id` values
    - Every referenced skill `id` exists in the skill list
+   - Every level is supported by evidence, with a short list of each skill, its level, and its evidence
    - No text stays in the other language after switching
    - No inline scripts or styles and no console errors
    - Language, CV menu, tabs, filters, matrix, highlight, theme, and copy email all work

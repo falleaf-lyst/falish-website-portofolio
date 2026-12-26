@@ -33,6 +33,7 @@
 
 - [ ] Nama, tanggal, dan angka sesuai dengan CV
 - [ ] Tidak ada informasi yang ditambahkan oleh AI
+- [ ] Setiap level kompetensi sesuai dengan bukti yang Anda miliki
 - [ ] Terjemahan pada kedua bahasa sudah Anda baca dan sesuai
 - [ ] Setiap pilihan Unduh CV membuka file yang benar
 - [ ] Semua tautan berfungsi

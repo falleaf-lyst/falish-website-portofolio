@@ -517,7 +517,7 @@ Navigasi:
 </div></header>
 ```
 
-Profil. Lembar di kanan menampilkan tiga kompetensi dengan level tertinggi:
+Profil. Lembar di kanan menampilkan tiga kompetensi dengan level tertinggi. Jika levelnya sama, dahulukan yang memiliki pengalaman terkait terbanyak. Posisi yang belum dimulai tidak dihitung:
 
 ```html
 <section class="hero" id="profile"><div class="wrap hero-grid">
@@ -619,6 +619,14 @@ Ikon:
 ## 7. Bagian kompetensi
 
 - Dua tab: Hard skill dan Soft skill.
+- Tentukan level berdasarkan bukti pada DATA DIRI, bukan jumlah keahlian yang disebutkan:
+  - 1 Dasar: memahami konsep, belum menerapkan
+  - 2 Berkembang: baru dipelajari atau diterapkan dalam lingkup terbatas, misalnya satu kegiatan atau sertifikat tanpa praktik
+  - 3 Cakap: diterapkan dalam beberapa tugas, termasuk proyek kuliah
+  - 4 Mahir: diterapkan berulang di situasi nyata atau memiliki hasil terukur
+  - 5 Ahli: menjadi rujukan atau membimbing orang lain
+- Posisi yang belum dimulai bukan bukti. Jika level pada DATA DIRI kosong, tentukan dengan patokan ini. Jika level yang diisi melebihi buktinya, tetap gunakan level tersebut dan sampaikan saran Anda di akhir jawaban.
+- Deskripsi kompetensi menyebutkan bukti yang nyata, misalnya kegiatan atau hasilnya.
 - Meter terdiri atas lima ruas. Ruas hingga level kompetensi memakai class `f`.
 - Panel rincian menampilkan lima kotak skala, deskripsi, alat, dan pengalaman terkait. Sembunyikan bagian yang kosong.
 - Matriks memiliki kolom Pengalaman, Proyek, dan Organisasi. Setiap sel menampilkan maksimum empat titik dan jumlah item terkait, atau tanda hubung jika tidak ada.
@@ -735,6 +743,7 @@ Tautan luar memakai `target="_blank" rel="noopener"`. Jangan menulis kata sandi,
    - Semua fakta berasal dari DATA DIRI
    - Struktur, urutan, dan `id` pada kedua file isi sama
    - Setiap `id` kompetensi yang dirujuk tersedia di daftar kompetensi
+   - Setiap level didukung bukti, disertai daftar singkat berisi kompetensi, level, dan buktinya
    - Tidak ada teks yang tertinggal dalam bahasa lain setelah bahasa diganti
    - Tidak ada skrip atau gaya inline dan tidak ada galat di konsol
    - Bahasa, menu CV, tab, filter, matriks, sorotan, tema, dan salin email berfungsi
