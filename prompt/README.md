@@ -19,7 +19,9 @@ Paket prompt gratis untuk membuat website portofolio seperti contoh di atas deng
 
 **Fitur website:** kompetensi dengan skala 1–5, matriks pengalaman terkait, filter projek, mode terang dan gelap, tampilan ponsel, serta header keamanan.
 
-Prompt ini bebas digunakan dan dikembangkan. Data, foto, dan CV pada contoh tidak termasuk.
+**Prompt engineering:** Falish Nur Rizki
+
+**Lisensi:** gratis dengan [lisensi MIT](../LICENSE). Foto, CV, isi, dan informasi pribadi pada website contoh tidak termasuk dan tetap milik Falish Nur Rizki.
 
 ## English
 
@@ -36,4 +38,6 @@ A free prompt package for building a portfolio website like the example above wi
 
 **Website features:** skills on a 1–5 scale, a related experience matrix, project filters, light and dark mode, a mobile layout, and security headers.
 
-You are free to use and adapt these prompts. The data, photo, and CV in the example are not included.
+**Prompt engineering:** Falish Nur Rizki
+
+**License:** free under the [MIT License](../LICENSE). The photo, CV, content, and personal information on the example website are not included and remain the property of Falish Nur Rizki.
