@@ -14,39 +14,39 @@ Change the accent color to [color code]. Adjust --accent and --accent-soft for l
 Replace the candlestick background with an SVG motif that suits the field of [field]. It must be calm, fixed on screen, fade upward, and not affect readability. Propose three ideas first and wait for my choice.
 ```
 
-## Add a second language
+## Add another language
 
 ```text
-Add a button to switch between [language 1] and [language 2]. Store both sets of text in content.js and the visitor's choice in localStorage. Update the lang attribute when the language changes. Do not translate names of people, institutions, or official titles.
+Add [language] to the website. Create a new content file with the same structure, order, and id values as content-en.js, add its interface text to ui.js, and add its button next to ID and EN. Do not translate names of people, institutions, or official titles.
 ```
 
 ## Add a new section
 
 ```text
-Add a [section name] section after [section name]. Data to show: [list of data]. Use the existing components and spacing. Add it to the navigation and content.js as well.
+Add a [section name] section after [section name]. Data to show: [list of data]. Use the existing components and spacing. Add it to the navigation, both content files, and ui.js as well.
 ```
 
 ## Update from a new CV
 
 ```text
-My CV has been updated and is attached. Compare it with content.js and list:
+My CV has been updated and is attached. Compare it with content-id.js and content-en.js and list:
 1. Information that differs
 2. Information missing from the website
 3. Information on the website that is no longer in the CV
 
-Suggest a change for each difference. Do not edit any file until I approve.
+Suggest a change for each difference. Do not edit any file until I approve. After approval, update both languages and the CV files.
 ```
 
 ## Shorten the text
 
 ```text
-Shorten the text in content.js without removing facts, figures, names, or field terms. Example of the problem: "[quote]". Show the text before and after. Do not change the design.
+Shorten the text in content-id.js and content-en.js without removing facts, figures, names, or field terms. Example of the problem: "[quote]". Show the text before and after. Do not change the design.
 ```
 
 ## Check quality
 
 ```text
-Check this website at 1366px and 390px, in light and dark mode. Test every tab, filter, matrix, menu, and button with a mouse and a keyboard. Report each problem with its cause, then fix it without changing parts that already work.
+Check this website at 1366px and 390px, in light and dark mode. In both languages, test every tab, filter, matrix, menu, CV download, and button with a mouse and a keyboard. Report each problem with its cause, then fix it without changing parts that already work.
 ```
 
 ## Check security

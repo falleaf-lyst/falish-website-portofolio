@@ -1,6 +1,6 @@
 # 2. Data Diri
 
-Salin formulir ini, isi sesuai CV Anda, lalu kirim bersama [prompt utama](01-prompt-utama.md). Kosongkan bagian yang tidak diperlukan. Tambahkan nomor baru jika memiliki lebih banyak item.
+Salin formulir ini, isi sesuai CV Anda, lalu tempelkan di baris terakhir [prompt utama](01-prompt-utama.md). Cukup isi dalam satu bahasa karena AI akan menerjemahkannya. Jika Anda memiliki CV dalam dua bahasa, isi keduanya agar istilahnya sesuai. Kosongkan bagian yang tidak diperlukan. Tambahkan nomor baru jika memiliki lebih banyak item.
 
 **Privasi:** website bersifat publik. Jangan mencantumkan nomor identitas, alamat lengkap, atau nomor telepon pribadi.
 
@@ -10,7 +10,8 @@ Salin formulir ini, isi sesuai CV Anda, lalu kirim bersama [prompt utama](01-pro
 DATA DIRI
 
 PENGATURAN
-Bahasa antarmuka: [Indonesia / Inggris]
+Bahasa website: [Indonesia dan Inggris / satu bahasa saja]
+Bahasa utama: [bahasa yang tampil pertama kali]
 Latar: [candlestick / polos / motif lain, misalnya garis denah untuk arsitek]
 Warna aksen: [kosongkan untuk hijau kebiruan bawaan, atau isi kode warna]
 
@@ -21,7 +22,7 @@ Bidang:
 Ringkasan: [2–3 kalimat: bidang yang ditekuni dan peran yang dicari]
 Kota:
 File foto: photo.jpg [rasio 4:5]
-File CV: cv.pdf
+File CV: cv-id.pdf (Indonesia), cv-en.pdf (Inggris) [hapus salah satu jika hanya memiliki satu CV]
 Diperbarui: [bulan dan tahun]
 Fakta singkat: [3–4 baris, misalnya Fokus, Angkatan, IPK, Bahasa]
 
@@ -51,14 +52,15 @@ PENGALAMAN KERJA
    Tempat:
    Periode:
    Status: [selesai / berjalan / akan datang]
+   Kalimat pengantar: [opsional, misalnya "Rencana tugas:" untuk posisi yang belum dimulai]
    Rincian: [2–6 poin, diawali kata kerja]
    ID kompetensi terkait:
 
-PROJEK
+PROYEK
 1. Judul:
    Kategori:
    Tanggal:
-   Ringkasan: [1–2 kalimat, sebutkan jika projek kelompok atau studi kasus]
+   Ringkasan: [1–2 kalimat, sebutkan jika proyek kelompok atau studi kasus]
    Rincian:
    Metode atau alat:
    ID kompetensi terkait:
@@ -72,11 +74,12 @@ ORGANISASI
    ID kompetensi terkait:
 
 PENCAPAIAN
-1. Jenis: [Penghargaan / Sertifikasi / Publikasi]
+1. Jenis: [Prestasi / Beasiswa / Sertifikasi / Publikasi]
    Judul:
    Penerbit:
    Tahun:
-   Catatan:
+   Catatan: [misalnya judul karya atau proposal]
+   Rincian: [opsional, peran dan kontribusi Anda]
    Tautan:
 
 KONTAK

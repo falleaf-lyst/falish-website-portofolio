@@ -10,14 +10,14 @@ Paket prompt gratis untuk membuat website portofolio seperti contoh di atas deng
 
 | No. | File | Kegunaan |
 |---|---|---|
-| 1 | [Prompt utama](id/01-prompt-utama.md) | Spesifikasi lengkap untuk membangun website |
+| 1 | [Prompt utama](id/01-prompt-utama.md) | Prompt siap pakai berisi spesifikasi, gaya, dan kerangka halaman |
 | 2 | [Data diri](id/02-data-diri.md) | Formulir yang diisi dengan data Anda |
-| 3 | [Prompt pengembangan](id/03-prompt-pengembangan.md) | Mengganti warna, latar, bahasa, dan menambah bagian |
+| 3 | [Prompt pengembangan](id/03-prompt-pengembangan.md) | Mengganti warna dan latar, serta menambah bahasa dan bagian |
 | 4 | [Panduan](id/04-panduan.md) | Langkah dari awal hingga website dipublikasikan |
 
-**Mulai cepat:** isi data diri, kirim bersama prompt utama ke AI, simpan hasilnya, lalu publikasikan.
+**Mulai cepat:** salin prompt utama, ganti baris terakhirnya dengan data diri Anda, kirim ke AI, simpan hasilnya, lalu publikasikan.
 
-**Fitur website:** kompetensi dengan skala 1–5, matriks pengalaman terkait, filter projek, mode terang dan gelap, tampilan ponsel, serta header keamanan.
+**Fitur website:** dua bahasa yang dapat dialihkan langsung, pilihan unduh CV per bahasa, kompetensi dengan skala 1–5, matriks pengalaman terkait, filter proyek, mode terang dan gelap, tampilan ponsel, serta header keamanan.
 
 **Prompt engineering:** Falish Nur Rizki
 
@@ -29,14 +29,14 @@ A free prompt package for building a portfolio website like the example above wi
 
 | No. | File | Purpose |
 |---|---|---|
-| 1 | [Main prompt](en/01-main-prompt.md) | Full specification for building the website |
+| 1 | [Main prompt](en/01-main-prompt.md) | A ready-to-use prompt with the specification, styles, and page skeleton |
 | 2 | [Personal data](en/02-your-data.md) | A form to complete with your own data |
-| 3 | [Extension prompts](en/03-extension-prompts.md) | Change colors, background, or language, and add sections |
+| 3 | [Extension prompts](en/03-extension-prompts.md) | Change colors and background, and add languages and sections |
 | 4 | [Guide](en/04-guide.md) | Steps from start to a published website |
 
-**Quick start:** complete your personal data, send it to the AI with the main prompt, save the result, and publish it.
+**Quick start:** copy the main prompt, replace its last line with your personal data, send it to the AI, save the result, and publish it.
 
-**Website features:** skills on a 1–5 scale, a related experience matrix, project filters, light and dark mode, a mobile layout, and security headers.
+**Website features:** two languages that switch instantly, a CV download for each language, skills on a 1–5 scale, a related experience matrix, project filters, light and dark mode, a mobile layout, and security headers.
 
 **Prompt engineering:** Falish Nur Rizki
 

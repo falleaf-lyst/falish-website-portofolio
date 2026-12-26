@@ -1,6 +1,6 @@
 # 2. Personal Data
 
-Copy this form, complete it from your CV, and send it with the [main prompt](01-main-prompt.md). Leave out what you do not need. Add new numbers if you have more items.
+Copy this form, complete it from your CV, and paste it into the last line of the [main prompt](01-main-prompt.md). One language is enough because the AI translates it. If you have a CV in both languages, fill in both so the terms match. Leave out what you do not need. Add new numbers if you have more items.
 
 **Privacy:** the website is public. Do not include identity numbers, your full address, or a personal phone number.
 
@@ -10,7 +10,8 @@ Copy this form, complete it from your CV, and send it with the [main prompt](01-
 PERSONAL DATA
 
 SETTINGS
-Interface language: [English / Indonesian / other]
+Website languages: [Indonesian and English / another pair / one language only]
+Main language: [the language shown first]
 Background: [candlestick / plain / another motif, such as floor plan lines for an architect]
 Accent color: [leave empty for the default teal, or enter a color code]
 
@@ -21,7 +22,7 @@ Field:
 Summary: [2–3 sentences: your field and the role you are looking for]
 City:
 Photo file: photo.jpg [4:5 ratio]
-CV file: cv.pdf
+CV files: cv-id.pdf (Indonesian), cv-en.pdf (English) [remove one if you only have one CV]
 Updated: [month and year]
 Quick facts: [3–4 lines, such as Focus, Class of, GPA, Languages]
 
@@ -51,6 +52,7 @@ WORK EXPERIENCE
    Place:
    Period:
    Status: [completed / ongoing / upcoming]
+   Intro line: [optional, such as "Planned responsibilities:" for a role that has not started]
    Details: [2–6 points, each starting with a verb]
    Related skill IDs:
 
@@ -72,11 +74,12 @@ ORGANIZATIONS
    Related skill IDs:
 
 ACHIEVEMENTS
-1. Type: [Award / Certification / Publication]
+1. Type: [Achievement / Scholarship / Certification / Publication]
    Title:
    Issuer:
    Year:
-   Note:
+   Note: [such as the title of the work or proposal]
+   Details: [optional, your role and contribution]
    Link:
 
 CONTACT

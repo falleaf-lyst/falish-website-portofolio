@@ -7,6 +7,7 @@ Website portofolio bidang Psikologi Industri dan Organisasi yang memuat kompeten
 ## Fitur
 
 - Kompetensi dengan skala penilaian diri 1–5, terhubung ke pengalaman dan proyek terkait
+- Dua bahasa (Indonesia dan Inggris) yang dapat dialihkan langsung, beserta CV dalam kedua bahasa
 - Filter proyek dan pencapaian
 - Mode terang dan gelap
 - Tampilan untuk desktop dan ponsel
@@ -26,11 +27,12 @@ HTML, CSS, dan JavaScript tanpa framework, dipublikasikan di Vercel. Prompt untu
 | Berkas | Isi |
 |---|---|
 | `index.html` | Kerangka halaman |
-| `content.js` | Seluruh teks dan data |
+| `content.js`, `content-en.js` | Isi website dalam bahasa Indonesia dan Inggris |
+| `bahasa.js` | Teks antarmuka dalam dua bahasa |
 | `script.js` | Logika tampilan |
 | `style.css` | Gaya tampilan |
 | `tema.js` | Pengaturan tema awal |
-| `font/` | Font Public Sans |
+| `font/` | Font IBM Plex Sans |
 | `prompt/` | Paket prompt untuk membuat website serupa |
 | `vercel.json` | Header keamanan |
 | `LICENSE` | Lisensi MIT dan cakupannya |
@@ -49,4 +51,4 @@ Kode website dan prompt gratis untuk digunakan dan dikembangkan dengan [lisensi 
 
 Lisensi ini tidak mencakup foto, CV, isi website, dan informasi pribadi lainnya. Semuanya tetap milik Falish Nur Rizki dan tidak boleh digunakan tanpa izin tertulis. Ganti dengan data Anda sendiri jika memakai kode ini.
 
-Font Public Sans memakai SIL Open Font License 1.1 (`font/OFL.txt`).
+Font IBM Plex Sans memakai SIL Open Font License 1.1 (`font/OFL.txt`).

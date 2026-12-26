@@ -1,5 +1,8 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    { "source": "/cv.pdf", "destination": "/CV_Falish%20Nur%20Rizki_Indonesian.pdf", "permanent": false }
+  ],
   "headers": [
     {
       "source": "/(.*)",

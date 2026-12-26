@@ -29,13 +29,14 @@ It does not include the following, which remain the property of
 Falish Nur Rizki, all rights reserved:
 
 - the photo (foto.jpg)
-- the CV (cv.pdf)
+- the CV files (CV_Falish Nur Rizki_Indonesian.pdf and
+  CV_Falish Nur Rizki_English.pdf)
 - the personal content of the website, including the text and data in
-  content.js and the personal details in index.html
+  content.js and content-en.js, and the personal details in index.html
 - any other personal information of Falish Nur Rizki
 
 These items may not be copied, modified, or redistributed without written
-permission. The data structure of content.js may be reused with your own data.
+permission. The data structure of these content files may be reused with your own data.
 
-The Public Sans font in the "font" folder is licensed separately under the
+The IBM Plex Sans font in the "font" folder is licensed separately under the
 SIL Open Font License 1.1 (see font/OFL.txt).
