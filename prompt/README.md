@@ -1,52 +1,39 @@
-# Dokumentasi Prompt Engineering
+# Prompt Website Portofolio
 
-Dokumentasi ini menjelaskan proses pengerjaan website portofolio dengan pendekatan prompt engineering: instruksi yang diberikan kepada AI, hasil yang diperoleh, evaluasi, serta keputusan pada setiap tahap.
+[Bahasa Indonesia](#bahasa-indonesia) | [English](#english)
 
-## Daftar dokumen
+**Contoh hasil / Live example:** https://falish-portfolio.vercel.app
 
-| Dokumen | Isi |
-|---|---|
-| [01-riwayat-prompt.md](01-riwayat-prompt.md) | Riwayat prompt dalam sembilan tahap, lengkap dengan tujuan, hasil, dan evaluasi |
-| [02-teknik-prompt.md](02-teknik-prompt.md) | Delapan teknik prompt, alasan penggunaan, dan penerapannya |
-| [03-templat-prompt.md](03-templat-prompt.md) | Lima templat prompt yang dapat digunakan kembali |
+## Bahasa Indonesia
 
-## Informasi projek
+Paket prompt gratis untuk membuat website portofolio seperti contoh di atas dengan AI pilihan Anda. Paket ini dapat digunakan untuk semua bidang.
 
-| Aspek | Keterangan |
-|---|---|
-| Nama projek | Website Portofolio Falish Nur Rizki |
-| Waktu pengerjaan | 13–26 Desember 2026 |
-| Model dan alat | Claude (Anthropic), termasuk Claude Code di Visual Studio Code |
-| Teknologi | HTML, CSS, JavaScript, Vercel, Git, dan GitHub |
-| Hasil | https://falish-portfolio.vercel.app |
-
-## Tujuan
-
-1. Menyajikan kompetensi, pendidikan, pengalaman, dan projek secara ringkas bagi perekrut.
-2. Menghubungkan setiap kompetensi dengan pengalaman yang mendukungnya.
-3. Menjaga kesesuaian isi website dengan CV.
-4. Menerapkan pengaturan keamanan yang memadai untuk website statis.
-
-## Pembagian peran
-
-| Aspek | Falish | AI |
+| No. | File | Kegunaan |
 |---|---|---|
-| Arah projek | Menetapkan tujuan, sasaran pembaca, dan batasan | Mengajukan alternatif beserta pertimbangannya |
-| Desain | Memilih arah dan menilai hasil | Menerapkan desain dalam kode |
-| Isi | Menyediakan data dan CV sebagai acuan | Menyusun usulan teks dan mencocokkannya dengan CV |
-| Kualitas | Meninjau, menerima, menolak, atau mengoreksi hasil | Menguji tampilan dan memeriksa galat |
-| Keamanan | Menetapkan kebutuhan | Menerapkan dan memverifikasi pengaturan |
-| Publikasi | Memutuskan waktu publikasi | Melakukan deploy dan verifikasi |
+| 1 | [Prompt utama](id/01-prompt-utama.md) | Spesifikasi lengkap untuk membangun website |
+| 2 | [Data diri](id/02-data-diri.md) | Formulir yang diisi dengan data Anda |
+| 3 | [Prompt pengembangan](id/03-prompt-pengembangan.md) | Mengganti warna, latar, bahasa, dan menambah bagian |
+| 4 | [Panduan](id/04-panduan.md) | Langkah dari awal hingga website dipublikasikan |
 
-## Alur kerja
+**Mulai cepat:** isi data diri, kirim bersama prompt utama ke AI, simpan hasilnya, lalu publikasikan.
 
-1. **Perumusan kebutuhan.** Tujuan, ruang lingkup, dan batasan dituangkan dalam prompt.
-2. **Pengajuan usulan.** Untuk perubahan besar, AI menyampaikan rencana sebelum mengubah file.
-3. **Pengambilan keputusan.** Setiap usulan disetujui, ditolak, atau dikoreksi.
-4. **Pengerjaan.** Perubahan diterapkan sesuai keputusan.
-5. **Pengujian.** Tampilan diperiksa pada ukuran desktop dan ponsel.
-6. **Publikasi dan verifikasi.** Setelah deploy, file di situs dicocokkan dengan file projek.
+**Fitur website:** kompetensi dengan skala 1–5, matriks pengalaman terkait, filter projek, mode terang dan gelap, tampilan ponsel, serta header keamanan.
 
-## Keterangan penyajian
+Prompt ini bebas digunakan dan dikembangkan. Data, foto, dan CV pada contoh tidak termasuk.
 
-Prompt dalam dokumentasi ini telah disunting ke dalam bahasa baku dan diringkas tanpa mengubah maksudnya. Dokumentasi memuat prompt yang memengaruhi arah, isi, atau kualitas website, dan tidak memuat informasi pribadi.
+## English
+
+A free prompt package for building a portfolio website like the example above with the AI of your choice. It works for any field.
+
+| No. | File | Purpose |
+|---|---|---|
+| 1 | [Main prompt](en/01-main-prompt.md) | Full specification for building the website |
+| 2 | [Personal data](en/02-your-data.md) | A form to complete with your own data |
+| 3 | [Extension prompts](en/03-extension-prompts.md) | Change colors, background, or language, and add sections |
+| 4 | [Guide](en/04-guide.md) | Steps from start to a published website |
+
+**Quick start:** complete your personal data, send it to the AI with the main prompt, save the result, and publish it.
+
+**Website features:** skills on a 1–5 scale, a related experience matrix, project filters, light and dark mode, a mobile layout, and security headers.
+
+You are free to use and adapt these prompts. The data, photo, and CV in the example are not included.

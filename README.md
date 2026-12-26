@@ -14,7 +14,7 @@ Website portofolio bidang Psikologi Industri dan Organisasi yang memuat kompeten
 
 ## Teknologi
 
-HTML, CSS, dan JavaScript tanpa framework, dipublikasikan di Vercel. Website dikembangkan dengan bantuan AI melalui prompt engineering. Prompt dan prosesnya didokumentasikan di folder [`prompt/`](prompt/README.md).
+HTML, CSS, dan JavaScript tanpa framework, dipublikasikan di Vercel. Website dikembangkan dengan bantuan AI melalui prompt engineering. Prompt untuk membuat website serupa tersedia gratis di folder [`prompt/`](prompt/README.md), dalam bahasa Indonesia dan Inggris.
 
 ## Struktur
 
@@ -26,7 +26,7 @@ HTML, CSS, dan JavaScript tanpa framework, dipublikasikan di Vercel. Website dik
 | `style.css` | Gaya tampilan |
 | `tema.js` | Pengaturan tema awal |
 | `font/` | Font Public Sans |
-| `prompt/` | Dokumentasi prompt pengerjaan |
+| `prompt/` | Paket prompt untuk membuat website serupa |
 | `vercel.json` | Header keamanan |
 
 ## Menjalankan secara lokal
@@ -39,4 +39,4 @@ Buka http://localhost:8000 di browser.
 
 ## Hak cipta
 
-Isi, foto, dan CV adalah milik Falish Nur Rizki. Font Public Sans memakai SIL Open Font License 1.1 (`font/OFL.txt`).
+Isi, foto, dan CV adalah milik Falish Nur Rizki. Prompt di folder `prompt/` bebas digunakan dan dikembangkan. Font Public Sans memakai SIL Open Font License 1.1 (`font/OFL.txt`).

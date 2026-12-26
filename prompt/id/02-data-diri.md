@@ -1,0 +1,110 @@
+# 2. Data Diri
+
+Salin formulir ini, isi sesuai CV Anda, lalu kirim bersama [prompt utama](01-prompt-utama.md). Kosongkan bagian yang tidak diperlukan. Tambahkan nomor baru jika memiliki lebih banyak item.
+
+**Privasi:** website bersifat publik. Jangan mencantumkan nomor identitas, alamat lengkap, atau nomor telepon pribadi.
+
+---
+
+```text
+DATA DIRI
+
+PENGATURAN
+Bahasa antarmuka: [Indonesia / Inggris]
+Latar: [candlestick / polos / motif lain, misalnya garis denah untuk arsitek]
+Warna aksen: [kosongkan untuk hijau kebiruan bawaan, atau isi kode warna]
+
+PROFIL
+Nama:
+Peran: [satu baris, misalnya "Desainer Grafis" atau "Mahasiswa S-1 Akuntansi"]
+Bidang:
+Ringkasan: [2–3 kalimat: bidang yang ditekuni dan peran yang dicari]
+Kota:
+File foto: photo.jpg [rasio 4:5]
+File CV: cv.pdf
+Diperbarui: [bulan dan tahun]
+Fakta singkat: [3–4 baris, misalnya Fokus, Angkatan, IPK, Bahasa]
+
+HARD SKILL
+1. ID: [kode pendek, misalnya data]
+   Nama:
+   Level 1–5:
+   Deskripsi: [satu kalimat]
+   Alat:
+
+SOFT SKILL
+1. ID:
+   Nama:
+   Level 1–5:
+   Deskripsi:
+
+PENDIDIKAN
+1. Institusi:
+   Program:
+   Periode:
+   IPK:
+   Mata kuliah relevan:
+   Catatan: [misalnya beasiswa]
+
+PENGALAMAN KERJA
+1. Posisi:
+   Tempat:
+   Periode:
+   Status: [selesai / berjalan / akan datang]
+   Rincian: [2–6 poin, diawali kata kerja]
+   ID kompetensi terkait:
+
+PROJEK
+1. Judul:
+   Kategori:
+   Tanggal:
+   Ringkasan: [1–2 kalimat, sebutkan jika projek kelompok atau studi kasus]
+   Rincian:
+   Metode atau alat:
+   ID kompetensi terkait:
+   Tautan:
+
+ORGANISASI
+1. Posisi:
+   Tempat:
+   Periode:
+   Rincian:
+   ID kompetensi terkait:
+
+PENCAPAIAN
+1. Jenis: [Penghargaan / Sertifikasi / Publikasi]
+   Judul:
+   Penerbit:
+   Tahun:
+   Catatan:
+   Tautan:
+
+KONTAK
+Kalimat ajakan:
+Email:
+LinkedIn:
+GitHub:
+Lainnya:
+```
+
+## Panduan menentukan level
+
+| Level | Arti |
+|---|---|
+| 1 Dasar | Memahami konsep dan memerlukan bimbingan |
+| 2 Berkembang | Pernah menerapkan dalam lingkup terbatas |
+| 3 Cakap | Dapat menerapkan secara mandiri pada tugas umum |
+| 4 Mahir | Terbiasa menerapkan dan dapat menangani kendala |
+| 5 Ahli | Menjadi rujukan dan dapat membimbing orang lain |
+
+Pilih level yang dapat Anda buktikan dengan contoh saat wawancara.
+
+## Mengisi formulir dari CV
+
+Jika CV sudah tersedia, lampirkan CV dan gunakan prompt berikut:
+
+```text
+Isi formulir DATA DIRI berikut berdasarkan CV terlampir. Gunakan hanya informasi yang tercantum di CV. Beri tanda [PERLU DIISI] pada data yang tidak ditemukan, termasuk level kompetensi. Jangan menebak.
+
+[tempel formulir]
+```
